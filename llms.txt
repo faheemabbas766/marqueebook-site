@@ -1,0 +1,11 @@
+# MarqueeBook (marquee management system)
+
+> Management software for marquees, banquet halls, lawns and wedding venues in Pakistan, MarqueeBook by RexWise (Islamabad).
+
+- Event calendar by hall and slot, with holds that expire and confirmed bookings; no double booking of a hall, date and slot.
+- Leads CRM for calls, WhatsApp, Facebook and walk-ins, with per-staff leads, replies and sales.
+- AI agent that answers calls and WhatsApp in Urdu or English, tells free dates and per-head rates, books visits and places holds; it never contacts the venue's own staff or vendors.
+- Per-head menu packages, decor and add-ons, advance and instalment payments with receipts (cash, bank, JazzCash, Easypaisa, Raast, cheque).
+- Expenses (electricity, gas, generator fuel, daily wages), vendors, staff attendance and salaries, inventory and breakage, per-event profit and monthly reports.
+- Works on phone and computer; one owner can run several marquees.
+- Demo: https://marqueebook.com/#demo
