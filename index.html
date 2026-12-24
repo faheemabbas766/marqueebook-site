@@ -73,6 +73,8 @@
       "@id": "https://marqueebook.com/#org",
       "name": "RexWise",
       "logo": "https://marqueebook.com/logo-mark.webp",
+      "email": "info@marqueebook.com",
+      "contactPoint": {"@type": "ContactPoint", "contactType": "sales", "email": "info@marqueebook.com", "areaServed": "PK", "availableLanguage": ["en", "ur"]},
       "url": "https://marqueebook.com/",
       "address": {"@type": "PostalAddress", "addressLocality": "Islamabad", "addressCountry": "PK"}
     },
@@ -308,6 +310,7 @@ textarea{min-height:90px;resize:vertical}
 footer{background:#1c0411;color:#d9b5c3;padding:44px 0;font-size:14px}
 footer .w{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center}
 footer .logo{color:#fff}
+.mailto{margin-top:22px;color:#f3cfdc}.mailto a{color:var(--gold2);font-weight:700}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
 </style>
 </head>
@@ -496,6 +499,7 @@ footer .logo{color:#fff}
         <li>Your halls, slots and menus set up for you</li>
         <li>Help moving bookings from your register</li>
       </ul>
+      <p class="mailto">Prefer email? Write to <a href="mailto:info@marqueebook.com">info@marqueebook.com</a></p>
     </div>
     <form id="df" novalidate>
       <h3>Your marquee details</h3>
@@ -522,7 +526,7 @@ footer .logo{color:#fff}
   <div class="w">
     <a class="logo" href="#top" aria-label="MarqueeBook home"><svg viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="LMc" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#b8336f"/><stop offset="1" stop-color="#3d0b28"/></linearGradient><linearGradient id="LMd" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe1a1"/><stop offset="1" stop-color="#d99a2b"/></linearGradient></defs><rect width="64" height="64" rx="16" fill="url(#LMc)"/><path d="M32 15V7l8 3-8 3" fill="#ff6f9c"/><path d="M9 47l10-20 13-12 13 12 10 20z" fill="url(#LMd)"/><path d="M25 47V33h14v14l-7-5z" fill="#3d0b28"/><g fill="#9c2560"><circle cx="16" cy="38" r="1.7"/><circle cx="21" cy="34" r="1.7"/><circle cx="43" cy="34" r="1.7"/><circle cx="48" cy="38" r="1.7"/></g><path d="M7 50h50" stroke="#ffe1a1" stroke-width="3" stroke-linecap="round"/></svg><b>Marquee<span>Book</span></b></a>
     <span>© <span id="yr"></span> MarqueeBook by RexWise · Marquee management system · Islamabad, Pakistan</span>
-    <span><a href="#tour">Tour</a> · <a href="#features">Features</a> · <a href="#faq">FAQ</a> · <a href="#demo">Book a demo</a></span>
+    <span><a href="mailto:info@marqueebook.com">info@marqueebook.com</a> · <a href="#tour">Tour</a> · <a href="#features">Features</a> · <a href="#faq">FAQ</a> · <a href="#demo">Book a demo</a></span>
   </div>
 </footer>
 <script>
